@@ -15,3 +15,8 @@ def check_status(status):
 
     # TODO: remove this later (Code Smell)
     return True
+
+def broken_check(val):
+    if val == val:  # Intentional Bug!
+        return 1 / 0  # Intentional Bug (ZeroDivisionError)!
+    return 0
